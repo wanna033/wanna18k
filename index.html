@@ -10,15 +10,16 @@
   <meta property="og:site_name" content="WANNA 18K · Haute Joaillerie" />
   <meta property="og:title" content="WANNA 18K · Joyería Fina en Oro 18K Ley 750" />
   <meta property="og:description" content="Explora 85 diseños en Oro 18K con gramaje exacto, lupa 3x y vista ampliada de cada joya. Cotiza directo por WhatsApp: 310 203 5327." />
-  <meta property="og:image" content="https://wanna033.github.io/wanna18k/og-preview.jpg" />
+  <meta property="og:image" content="https://wanna033.github.io/wanna18k/og-wanna-editorial.jpg" />
   <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="WANNA 18K · Joyería Fina en Oro 18K Ley 750" />
   <meta name="twitter:description" content="Catálogo privado de 85 diseños en Oro 18K con gramaje exacto y cita por WhatsApp." />
-  <meta name="twitter:image" content="https://wanna033.github.io/wanna18k/og-preview.jpg" />
+  <meta name="twitter:image" content="https://wanna033.github.io/wanna18k/og-wanna-editorial.jpg" />
   <link rel="stylesheet" href="site.css" />
+  <link rel="stylesheet" href="editorial.css" />
   <script src="vendor/lucide.min.js" defer onload="lucide.createIcons()"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -468,6 +469,7 @@
       </a>
 
       <nav class="hidden lg:flex items-center gap-5 text-xs xl:text-sm text-ivory/80 whitespace-nowrap">
+        <a href="#editorial" class="hover:text-gold-400 transition">Editorial</a>
         <a href="#vitrina" class="hover:text-gold-400 transition">Salas</a>
         <a href="#catalogo" class="hover:text-gold-400 transition">Catálogo (85)</a>
         <a href="#atelier" class="hover:text-gold-400 transition">Atelier</a>
@@ -542,6 +544,41 @@
     </div>
   </section>
 
+  <!-- EDITORIAL -->
+  <section id="editorial" class="editorial-section" aria-labelledby="editorial-title">
+    <div class="editorial-inner">
+      <div class="editorial-heading">
+        <div><span class="editorial-kicker">Wanna 18K · Editorial</span>
+          <h2 id="editorial-title">La joyería en escena</h2>
+        </div>
+        <p>Ideas para llevar tus joyas. Explora las categorías desde cada fotografía.</p>
+      </div>
+      <div class="editorial-grid">
+        <a class="editorial-card" href="#catalogo" data-editorial-cat="aretes">
+          <div class="editorial-image"><img src="editorial/modelo-85.webp" alt="Fotografía editorial de joyería en modelo, aretes de presencia" loading="lazy" decoding="async" width="900" height="1125" /></div>
+          <div class="editorial-caption"><h3>Aretes de presencia</h3><span aria-hidden="true">↗</span></div>
+          <p>Aros y aretes que enmarcan el rostro.</p>
+        </a>
+        <a class="editorial-card" href="#catalogo" data-editorial-cat="cadenas">
+          <div class="editorial-image"><img src="editorial/modelo-70.webp" alt="Fotografía editorial de joyería en modelo, cadenas en capas" loading="lazy" decoding="async" width="900" height="1125" /></div>
+          <div class="editorial-caption"><h3>Cadenas en capas</h3><span aria-hidden="true">↗</span></div>
+          <p>Texturas doradas para combinar a tu manera.</p>
+        </a>
+        <a class="editorial-card" href="#catalogo" data-editorial-cat="cadenas">
+          <div class="editorial-image"><img src="editorial/modelo-2.webp" alt="Fotografía editorial de joyería en modelo, estilo masculino" loading="lazy" decoding="async" width="900" height="1125" /></div>
+          <div class="editorial-caption"><h3>Estilo masculino</h3><span aria-hidden="true">↗</span></div>
+          <p>Cadenas como punto focal del conjunto.</p>
+        </a>
+        <a class="editorial-card" href="#catalogo" data-editorial-cat="aretes">
+          <div class="editorial-image"><img src="editorial/modelo-50.webp" alt="Fotografía editorial de joyería en modelo, el detalle de los aros" loading="lazy" decoding="async" width="900" height="1125" /></div>
+          <div class="editorial-caption"><h3>El detalle de los aros</h3><span aria-hidden="true">↗</span></div>
+          <p>Una mirada cercana a los aretes de aro.</p>
+        </a>
+      </div>
+      <p class="editorial-disclaimer">Fotografías editoriales de inspiración. Las personas no representan a la marca. Las joyas mostradas son referencias visuales.</p>
+    </div>
+  </section>
+
   <!-- VITRINA BOUTIQUE INTERACTIVA -->
   <section id="vitrina" class="py-8 md:py-12 border-t border-gold-500/15 bg-gradient-to-b from-obsidian via-emeraldDeep/15 to-obsidian">
     <div class="max-w-7xl mx-auto px-4">
@@ -568,6 +605,7 @@
         <div>
           <span class="text-xs uppercase tracking-[0.2em] text-gold-400 font-semibold">Colección Wanna 18K</span>
           <h2 class="font-serif text-2xl sm:text-3xl font-bold mt-1">Catálogo Completo con Gramaje y Precio</h2>
+          <p class="catalog-photo-note">Las fotografías son ilustrativas. Confirma el diseño y material de cada pieza por WhatsApp.</p>
         </div>
         <div class="text-xs text-ivory/65 bg-charcoal border border-gold-500/20 rounded-xl px-3.5 py-2 inline-flex items-center gap-2 self-start md:self-auto">
           <i data-lucide="scale" class="w-4 h-4 text-gold-400 shrink-0"></i>
@@ -1481,93 +1519,93 @@
     }
 
     const CATALOG_PHOTOS = {
-  "CAD-01": "catalogo-fotos/o_cad_3.jpg",
-  "CAD-02": "catalogo-fotos/c7.jpg",
-  "CAD-03": "catalogo-fotos/cadena-singapur.jpg",
-  "CAD-04": "catalogo-fotos/c36.jpg",
-  "CAD-05": "catalogo-fotos/c72.jpg",
-  "CAD-06": "catalogo-fotos/c11.jpg",
-  "CAD-07": "catalogo-fotos/franco-detalle.jpg",
-  "CAD-08": "catalogo-fotos/c1.jpg",
-  "CAD-09": "catalogo-fotos/pendiente-CAD.svg",
-  "CAD-10": "catalogo-fotos/pendiente-CAD.svg",
-  "DIJ-01": "catalogo-fotos/o_dij_6.jpg",
-  "DIJ-02": "catalogo-fotos/san-benito.jpg",
-  "DIJ-03": "catalogo-fotos/pendiente-DIJ.svg",
-  "DIJ-04": "catalogo-fotos/c93.jpg",
-  "DIJ-05": "catalogo-fotos/e14.jpg",
-  "DIJ-06": "catalogo-fotos/pendiente-DIJ.svg",
-  "DIJ-07": "catalogo-fotos/pendiente-DIJ.svg",
-  "DIJ-08": "catalogo-fotos/pendiente-DIJ.svg",
-  "DIJ-09": "catalogo-fotos/nombre-personalizado.jpg",
-  "DIJ-10": "catalogo-fotos/pendiente-DIJ.svg",
-  "PUL-01": "catalogo-fotos/o_pul_6.jpg",
-  "PUL-02": "catalogo-fotos/pendiente-PUL.svg",
-  "PUL-03": "catalogo-fotos/pendiente-PUL.svg",
-  "PUL-04": "catalogo-fotos/pendiente-PUL.svg",
-  "PUL-05": "catalogo-fotos/o_pul_5.jpg",
-  "PUL-06": "catalogo-fotos/pendiente-PUL.svg",
-  "PUL-07": "catalogo-fotos/o_pul_8.jpg",
-  "PUL-08": "catalogo-fotos/pendiente-PUL.svg",
-  "PUL-09": "catalogo-fotos/c59.jpg",
-  "PUL-10": "catalogo-fotos/pendiente-PUL.svg",
-  "ESC-01": "catalogo-fotos/o_esc_1.jpg",
-  "ESC-02": "catalogo-fotos/pendiente-ESC.svg",
-  "ESC-03": "catalogo-fotos/pendiente-ESC.svg",
-  "ESC-04": "catalogo-fotos/e2.jpg",
-  "ESC-05": "catalogo-fotos/pendiente-ESC.svg",
-  "ESC-06": "catalogo-fotos/o_wb_esc_1.jpg",
-  "ESC-07": "catalogo-fotos/pendiente-ESC.svg",
-  "ESC-08": "catalogo-fotos/pendiente-ESC.svg",
-  "ESC-09": "catalogo-fotos/pendiente-ESC.svg",
-  "ESC-10": "catalogo-fotos/o_pul_4.jpg",
-  "ARE-01": "catalogo-fotos/o_are_10.jpg",
-  "ARE-02": "catalogo-fotos/o_lux_are_4.jpg",
-  "ARE-03": "catalogo-fotos/o_are_8.jpg",
-  "ARE-04": "catalogo-fotos/pendiente-ARE.svg",
-  "ARE-05": "catalogo-fotos/o_are_4.jpg",
-  "ARE-06": "catalogo-fotos/pendiente-ARE.svg",
-  "ARE-07": "catalogo-fotos/o_lux_are_1.jpg",
-  "ARE-08": "catalogo-fotos/pendiente-ARE.svg",
-  "ARE-09": "catalogo-fotos/pendiente-ARE.svg",
-  "ARE-10": "catalogo-fotos/o_are_7.jpg",
-  "ARE-11": "catalogo-fotos/o_lux_are_2.jpg",
-  "ARE-12": "catalogo-fotos/pendiente-ARE.svg",
-  "ARE-13": "catalogo-fotos/o_are_3.jpg",
-  "ARE-14": "catalogo-fotos/pendiente-ARE.svg",
-  "ARE-15": "catalogo-fotos/o_are_1.jpg",
-  "ARE-16": "catalogo-fotos/pendiente-ARE.svg",
-  "ARE-17": "catalogo-fotos/pendiente-ARE.svg",
-  "ARE-18": "catalogo-fotos/o_are_2.jpg",
-  "ARE-19": "catalogo-fotos/pendiente-ARE.svg",
-  "ARE-20": "catalogo-fotos/o_are_6.jpg",
-  "ANA-01": "catalogo-fotos/o_ana_3.jpg",
-  "ANA-02": "catalogo-fotos/c55.jpg",
-  "ANA-03": "catalogo-fotos/pendiente-ANA.svg",
-  "ANA-04": "catalogo-fotos/o_ana_1.jpg",
-  "ANA-05": "catalogo-fotos/pendiente-ANA.svg",
-  "ANA-06": "catalogo-fotos/e23.jpg",
-  "ANA-07": "catalogo-fotos/pendiente-ANA.svg",
-  "ANA-08": "catalogo-fotos/pendiente-ANA.svg",
-  "ANA-09": "catalogo-fotos/pendiente-ANA.svg",
-  "ANA-10": "catalogo-fotos/o_flag_ring_1.jpg",
-  "ANA-11": "catalogo-fotos/pendiente-ANA.svg",
-  "ANA-12": "catalogo-fotos/pendiente-ANA.svg",
-  "ANA-13": "catalogo-fotos/c25.jpg",
-  "ANA-14": "catalogo-fotos/pendiente-ANA.svg",
-  "ANA-15": "catalogo-fotos/c44.jpg",
-  "ANB-01": "catalogo-fotos/o_anb_2.jpg",
-  "ANB-02": "catalogo-fotos/pendiente-ANB.svg",
-  "ANB-03": "catalogo-fotos/pendiente-ANB.svg",
-  "ANB-04": "catalogo-fotos/c58.jpg",
-  "ANB-05": "catalogo-fotos/pendiente-ANB.svg",
-  "ANB-06": "catalogo-fotos/pendiente-ANB.svg",
-  "ANB-07": "catalogo-fotos/pendiente-ANB.svg",
-  "ANB-08": "catalogo-fotos/o_anb_5.jpg",
-  "ANB-09": "catalogo-fotos/pendiente-ANB.svg",
-  "ANB-10": "catalogo-fotos/pendiente-ANB.svg"
+  "CAD-01": "joyeria-foto/commons-004.webp",
+  "CAD-02": "joyeria-foto/commons-007.webp",
+  "CAD-03": "joyeria-foto/pex-42.webp",
+  "CAD-04": "joyeria-foto/commons-035.webp",
+  "CAD-05": "joyeria-foto/commons-072.webp",
+  "CAD-06": "joyeria-foto/commons-019.webp",
+  "CAD-07": "joyeria-foto/commons-014.webp",
+  "CAD-08": "joyeria-foto/commons-002.webp",
+  "CAD-09": "joyeria-foto/commons-000.webp",
+  "CAD-10": "joyeria-foto/commons-012.webp",
+  "DIJ-01": "joyeria-foto/pex-87.webp",
+  "DIJ-02": "joyeria-foto/pex-60.webp",
+  "DIJ-03": "joyeria-foto/pex-51.webp",
+  "DIJ-04": "joyeria-foto/pex-53.webp",
+  "DIJ-05": "joyeria-foto/pex-1.webp",
+  "DIJ-06": "joyeria-foto/pex-109.webp",
+  "DIJ-07": "joyeria-foto/pex-163.webp",
+  "DIJ-08": "joyeria-foto/pex-12.webp",
+  "DIJ-09": "joyeria-foto/pex-47.webp",
+  "DIJ-10": "joyeria-foto/pex-9.webp",
+  "PUL-01": "joyeria-foto/pex-29.webp",
+  "PUL-02": "joyeria-foto/pex-28.webp",
+  "PUL-03": "joyeria-foto/pex-34.webp",
+  "PUL-04": "joyeria-foto/pex-32.webp",
+  "PUL-05": "joyeria-foto/pex-30.webp",
+  "PUL-06": "joyeria-foto/pex-120.webp",
+  "PUL-07": "joyeria-foto/pex-31.webp",
+  "PUL-08": "joyeria-foto/pex-118.webp",
+  "PUL-09": "joyeria-foto/pex-46.webp",
+  "PUL-10": "joyeria-foto/pex-119.webp",
+  "ESC-01": "joyeria-foto/pex-115.webp",
+  "ESC-02": "joyeria-foto/pex-86.webp",
+  "ESC-03": "joyeria-foto/pex-117.webp",
+  "ESC-04": "joyeria-foto/pex-151.webp",
+  "ESC-05": "joyeria-foto/pex-34.webp",
+  "ESC-06": "joyeria-foto/pex-110.webp",
+  "ESC-07": "joyeria-foto/pex-82.webp",
+  "ESC-08": "joyeria-foto/pex-84.webp",
+  "ESC-09": "joyeria-foto/pex-125.webp",
+  "ESC-10": "joyeria-foto/pex-72.webp",
+  "ARE-01": "joyeria-foto/pex-153.webp",
+  "ARE-02": "joyeria-foto/pex-122.webp",
+  "ARE-03": "joyeria-foto/pex-123.webp",
+  "ARE-04": "joyeria-foto/pex-81.webp",
+  "ARE-05": "joyeria-foto/pex-38.webp",
+  "ARE-06": "joyeria-foto/pex-137.webp",
+  "ARE-07": "joyeria-foto/pex-147.webp",
+  "ARE-08": "joyeria-foto/pex-159.webp",
+  "ARE-09": "joyeria-foto/pex-78.webp",
+  "ARE-10": "joyeria-foto/pex-129.webp",
+  "ARE-11": "joyeria-foto/pex-52.webp",
+  "ARE-12": "joyeria-foto/pex-88.webp",
+  "ARE-13": "joyeria-foto/pex-62.webp",
+  "ARE-14": "joyeria-foto/pex-130.webp",
+  "ARE-15": "joyeria-foto/pex-27.webp",
+  "ARE-16": "joyeria-foto/pex-154.webp",
+  "ARE-17": "joyeria-foto/pex-121.webp",
+  "ARE-18": "joyeria-foto/pex-161.webp",
+  "ARE-19": "joyeria-foto/pex-75.webp",
+  "ARE-20": "joyeria-foto/pex-65.webp",
+  "ANA-01": "joyeria-foto/pex-45.webp",
+  "ANA-02": "joyeria-foto/commons-055.webp",
+  "ANA-03": "joyeria-foto/commons-052.webp",
+  "ANA-04": "joyeria-foto/pex-73.webp",
+  "ANA-05": "joyeria-foto/pex-83.webp",
+  "ANA-06": "joyeria-foto/pex-105.webp",
+  "ANA-07": "joyeria-foto/pex-110.webp",
+  "ANA-08": "joyeria-foto/pex-106.webp",
+  "ANA-09": "joyeria-foto/commons-051.webp",
+  "ANA-10": "joyeria-foto/pex-134.webp",
+  "ANA-11": "joyeria-foto/pex-61.webp",
+  "ANA-12": "joyeria-foto/pex-124.webp",
+  "ANA-13": "joyeria-foto/commons-025.webp",
+  "ANA-14": "joyeria-foto/pex-156.webp",
+  "ANA-15": "joyeria-foto/commons-044.webp",
+  "ANB-01": "joyeria-foto/pex-134.webp",
+  "ANB-02": "joyeria-foto/pex-106.webp",
+  "ANB-03": "joyeria-foto/pex-26.webp",
+  "ANB-04": "joyeria-foto/pex-94.webp",
+  "ANB-05": "joyeria-foto/pex-148.webp",
+  "ANB-06": "joyeria-foto/pex-45.webp",
+  "ANB-07": "joyeria-foto/pex-97.webp",
+  "ANB-08": "joyeria-foto/pex-160.webp",
+  "ANB-09": "joyeria-foto/commons-058.webp",
+  "ANB-10": "joyeria-foto/pex-112.webp"
 };
-    const PHOTO_PENDING = new Set(["CAD-09", "CAD-10", "DIJ-03", "DIJ-06", "DIJ-07", "DIJ-08", "DIJ-10", "PUL-02", "PUL-03", "PUL-04", "PUL-06", "PUL-08", "PUL-10", "ESC-02", "ESC-03", "ESC-05", "ESC-07", "ESC-08", "ESC-09", "ARE-04", "ARE-06", "ARE-08", "ARE-09", "ARE-12", "ARE-14", "ARE-16", "ARE-17", "ARE-19", "ANA-03", "ANA-05", "ANA-07", "ANA-08", "ANA-09", "ANA-11", "ANA-12", "ANA-14", "ANB-02", "ANB-03", "ANB-05", "ANB-06", "ANB-07", "ANB-09", "ANB-10"]);
+    const PHOTO_PENDING = new Set();
     function getProductImage(p) {
       return CATALOG_PHOTOS[p.id] || 'catalogo-fotos/pendiente-ANA.svg';
     }
@@ -1723,7 +1761,7 @@
                 ${p.name}
               </h3>
               <p class="text-xs text-ivory/60 mt-1 line-clamp-1">${p.measures}</p>
-              <p class="text-[10px] text-ivory/55 mt-1">${PHOTO_PENDING.has(p.id) ? "Fotografía por confirmar" : "Imagen de referencia"}</p>
+              <p class="text-[10px] text-ivory/55 mt-1">${PHOTO_PENDING.has(p.id) ? "Fotografía por confirmar" : "Foto ilustrativa"}</p>
             </div>
             <div class="mt-4 pt-3 border-t border-gold-500/15">
               <div class="text-base sm:text-lg font-bold text-gold-300">${fmtCOP(p.price)} <span class="text-[11px] font-normal text-ivory/50">COP</span></div>
@@ -1864,7 +1902,7 @@
 
     function buildProductAngles(p) {
       return [
-        { label: PHOTO_PENDING.has(p.id) ? "Fotografía por confirmar" : "Imagen de referencia", short: "Vista general", src: getProductImage(p), zoom: 1, ox: 50, oy: 50, filter: "none", shine: false },
+        { label: PHOTO_PENDING.has(p.id) ? "Fotografía por confirmar" : "Foto ilustrativa", short: "Vista general", src: getProductImage(p), zoom: 1, ox: 50, oy: 50, filter: "none", shine: false },
         { label: PHOTO_PENDING.has(p.id) ? "Fotografía por confirmar" : "Detalle ampliado", short: "Detalle", src: getProductImage(p), zoom: 1.7, ox: 50, oy: 50, filter: "none", shine: false }
       ];
     }
@@ -2143,9 +2181,9 @@
       document.getElementById("showHeroGalleryBtn").addEventListener("click", e => {
         const gallery = document.getElementById("heroGallery");
         if (!gallery.children.length) {
-          [IMG_MAP.lifestylePareja, IMG_MAP.lifestyleMujer, IMG_MAP.hero, IMG_MAP.proceso].forEach((src, i) => {
+          ["editorial/modelo-85.webp", "editorial/modelo-70.webp", "editorial/modelo-2.webp", "editorial/modelo-50.webp"].forEach((src, i) => {
             const img = document.createElement("img"); img.src = src;
-            img.alt = ["Presentación de colección", "Joyería de colección", "Vitrina", "Taller"][i];
+            img.alt = ["Editorial de aretes", "Editorial de cadenas", "Editorial masculina", "Detalle de aretes"][i];
             img.loading = "lazy"; gallery.appendChild(img);
           });
         }
@@ -2773,6 +2811,20 @@ Quiero confirmar disponibilidad o Plan Separe del 30%.`;
         giftNote.addEventListener("input", appendGiftToCartWa);
       }
     })();
+    document.querySelectorAll("[data-editorial-cat]").forEach(link => {
+      link.addEventListener("click", () => {
+        activeCategory = link.dataset.editorialCat;
+        searchQuery = "";
+        onlyFavorites = false;
+        document.getElementById("searchInput").value = "";
+        document.getElementById("clearSearchBtn").classList.add("hidden");
+        const fav = document.getElementById("favFilterBtn");
+        fav.classList.remove("gold-btn");
+        fav.setAttribute("aria-pressed", "false");
+        renderCategoryTabs();
+        renderProducts();
+      });
+    });
   </script>
 </body>
 </html>
